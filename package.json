@@ -1,0 +1,21 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "`queuectl` is a minimal, production-grade job queue system built with Node.js and SQLite. It manages background jobs, handles retries with exponential backoff, and maintains a Dead Letter Queue (DLQ).",
+  "main": "index.js",
+  "bin": {
+    "queuectl": "bin/queuectl.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.2"
+  }
+}
